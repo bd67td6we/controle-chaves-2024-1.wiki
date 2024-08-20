@@ -5,7 +5,9 @@ Este documento possui como objetivo a elucidação das questões relacionadas à
 Este artefato documenta assuntos relacionados a visões de casos de uso e de lógica do projeto.
 # 2. Visão dos Casos de Uso
 ![xvideos](https://github.com/bd67td6we/controle-chaves-2024-1/assets/163913417/bf440d4f-ca2c-4537-b476-77f2458e1707)
-##2.1 Atores de casos de Uso
+
+## 2.1 Atores de casos de Uso
+
 |
 |O problema seria| dificuldade de controlar entrega/posse das chaves |
 |----------------|----------|
