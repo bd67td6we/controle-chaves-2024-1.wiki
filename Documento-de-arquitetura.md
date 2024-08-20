@@ -1,16 +1,51 @@
 # 1. Introdução
-## 1.1 Finalidade
-Este documento possui como objetivo a elucidação das questões relacionadas à implementação arquitetônica do projeto Escola-X, desenvolvido nas disciplinas de Métodos de Desenvolvimento de Software e Gestão de Portfólios e Projetos de Software, que possui como cliente principal a diretoria da escola CEM 01 do Gama.
-## 1.2 Escopo
+## 1.1 Propósito
+Este documento tem como objetivo definir e organizar as características sobre o desenvolvimento da solução Projeto Keys.
+
+Ele também possui como objetivo a elucidação das questões relacionadas à implementação arquitetônica do projeto Escola-X, desenvolvido nas disciplinas de Métodos de Desenvolvimento de Software e Gestão de Portfólios e Projetos de Software, que possui como cliente principal a diretoria da escola CEM 01 do Gama.
+
+## 1.2 Escopo do Projeto
+Este projeto tem como finalidade suprir a necessidade de  controle e gerenciamento da entrega e posse das chaves em uma 
+instituição de ensino
+
+A direção busca uma solução em software para substituir um sistema previamente implementado, sendo que, deve possuir
+como característica fundamental a confiabilidade
+
+O software, a ser implementado, deve monitorar a esperança e atividades escolares dos alunos mantendo os responsáveis
+informados.
+
+# 2. Posição
+## 2.1 Oportunidade de Negócios
+Em um ambiente onde a segurança é primordial, cada entrega de chave requer um controle minucioso. Nossa aplicação web
+oferece uma plataforma centralizada, onde cada solicitação, entrega a devolução de chaves são registradas de forma
+sistemática. Adeus aos registros em papel propensos a erros e á confusão de comunicação. Com a nossa solução, cada passo é
+digitalizado, rastreável e facilmente acessível.
+
+## 2.2 Instrução do Problema
+
+|O problema seria| dificuldade de controlar entrega/posse das chaves |
+|----------------|----------|
+|**que afeta**| servidores e alunos |
+|**cujo impacto é**| atrasar aula, não ter limpeza dos ambientes, não saber com quem está a chave e troca de fechadura
+|**e uma boa solução seria**| uma aplição web para o cadastro das entregas e posse das chaves|
+
+# 2.3 Instrução de posição do produto
+|para|***os servidores e alunos***|
+|----|----------------------------|
+|Que| Necessita de uma ferramenta para o controle das entregas e posse das chaves|
+|O  | Projeto keys é uma aplicação web|
+|Que| indentifica o servidor e/ou aluno de posse da chave e o momento(data e hora) de entrega e devolução. |
+|Diferente do| método atual e manual |
+|Nosso produto| é uma alternativa segura e eficiente para o controle de entrega/posse das chaves. |
+  
 Este artefato documenta assuntos relacionados a visões de casos de uso e de lógica do projeto.
 # 2. Visão dos Casos de Uso
 ![xvideos](https://github.com/bd67td6we/controle-chaves-2024-1/assets/163913417/bf440d4f-ca2c-4537-b476-77f2458e1707)
 
 ## 2.1 Atores de casos de Uso
 
-|
-|O problema seria| dificuldade de controlar entrega/posse das chaves |
+|Ator| Descrição |
 |----------------|----------|
-|**que afeta**| servidores e alunos |
-|**cujo impacto é**| a limpeza dos laboratórios e aulas|
-|**e uma boa solução seria**| uma aplição web para o cadastro das entregas e posse das chaves|
+|Usuário| É o perfil comum de aceso ao sistema:alunos e terceirizados.|
+|Servidor|Docentes e Técnicos Administrativos|
+|Vigilante|Perfil responsável por gerenciar posse das chaves|
