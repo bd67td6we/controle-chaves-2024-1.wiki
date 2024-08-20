@@ -49,3 +49,4 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 |Usuário| É o perfil comum de aceso ao sistema:alunos e terceirizados.|
 |Servidor|Docentes e Técnicos Administrativos|
 |Vigilante|Perfil responsável por gerenciar posse das chaves|
+
