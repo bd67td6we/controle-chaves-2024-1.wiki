@@ -50,3 +50,9 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 |Servidor|Docentes e Técnicos Administrativos|
 |Vigilante|Perfil responsável por gerenciar posse das chaves|
 
+# 3.1 Classe
+# 3.2 Colaboração entre Classes
+* O objetivo deste tópico é apresentar as principais colaboração entres as classes para executar suas funções dentro do sistema.
+# 3.2.1 Cartão CRC
+
+![Captura de tela 2024-08-20 160925](https://github.com/user-attachments/assets/def2f05a-ea7d-452f-b2d8-4ee907ff6c5d)
