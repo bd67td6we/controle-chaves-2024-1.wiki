@@ -68,3 +68,9 @@ para um usuário
 - Verificar se o usuário tem autorização.
 - Add data de entrega da chave
 - Mudar a Chave para indisponivel. 
+
+**Resoonsabilidades**: devolver( ) - retirar a posse da Chave
+de um usuário.
+- Verificar se a chave existe.
+- Cadastrar a data de devolução da chave
+- Mudar a chave para disponivel
