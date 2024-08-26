@@ -56,3 +56,15 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 # 3.2.1 Cartão CRC
 
 ![Captura de tela 2024-08-20 160925](https://github.com/user-attachments/assets/def2f05a-ea7d-452f-b2d8-4ee907ff6c5d)
+
+### 3.2.2 Lógica das responsabilidades
+**Classse**: Posse
+**Resoonsabilidades**: cadastrar( ) - Cadastrar a posse de uma Chave
+para um usuário
+- Verificar se o usuário(matricula) existe.
+- Criar objeto usuário com a amatricula repassada
+- Verificar se o usuário(código) existe.
+- Criar objeto chaveVerificar se a chave está disponivel
+- Verificar se o usuário tem autorização.
+- Add data de entrega da chave
+- Mudar a Chave para indisponivel. 
