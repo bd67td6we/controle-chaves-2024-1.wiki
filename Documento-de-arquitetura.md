@@ -58,19 +58,25 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 ![Captura de tela 2024-08-20 160925](https://github.com/user-attachments/assets/def2f05a-ea7d-452f-b2d8-4ee907ff6c5d)
 
 ### 3.2.2 Lógica das responsabilidades
-**Classse**: Posse
-**Resoonsabilidades**: cadastrar( ) - Cadastrar a posse de uma Chave
+**Classe**: Posse
+**Responsabilidades**: cadastrar( ) - Cadastrar a posse de uma Chave
 para um usuário
 - Verificar se o usuário(matricula) existe.
-- Criar objeto usuário com a amatricula repassada
+- Criar objeto usuário com a matricula repassada
 - Verificar se o usuário(código) existe.
-- Criar objeto chaveVerificar se a chave está disponivel
+- Criar objeto chave Verificar se a chave está disponível
 - Verificar se o usuário tem autorização.
 - Add data de entrega da chave
-- Mudar a Chave para indisponivel. 
+- Mudar a Chave para indisponível. 
 
-**Resoonsabilidades**: devolver( ) - retirar a posse da Chave
+**Responsabilidades**: devolver( ) - retirar a posse da Chave
 de um usuário.
 - Verificar se a chave existe.
 - Cadastrar a data de devolução da chave
-- Mudar a chave para disponivel
+- Mudar a chave para disponível
+
+**Responsabilidades**: Transferir( ) - transferir a posse da Chave para um usuário para outro usuário
+- Certifica-se de que a chave está sob posse de usuário.
+- garantir a transferência posse da chave para o usuário.
+- alterar a posse da chave para o novo usuário.
+- informar o novo usuário sobre a posse da chave, e informar o usuário anterior sobre a transferência se necessario.*
